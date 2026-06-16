@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+frontend/pkg/
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# Local planning docs
+docs/plans/

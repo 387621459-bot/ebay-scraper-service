@@ -1,0 +1,5 @@
+# Pinme config file
+# Project name (required)
+project_name = "ebay-scraper-service-c7cb"
+frontend_url = "https://39d70348.pinme.dev"
+api_url = "https://ebay-scraper-service-c7cb.api.pinme.pro"

@@ -1,0 +1,1 @@
+{"main_module":"worker.js","project_name":"ebay-scraper-service-c7cb","bindings":[{"type":"secret_text","name":"API_KEY","text":"d6c045230d41ed2ccbdd3ec00a19c39311d8d551338e6b5f5e2d54b415e4d26c"},{"type":"plain_text","name":"PROJECT_NAME","text":"ebay-scraper-service-c7cb"}],"compatibility_date":"2024-01-01"}
